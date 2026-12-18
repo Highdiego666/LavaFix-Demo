@@ -1,0 +1,13 @@
+const menu=document.querySelector('#menu'),links=document.querySelector('#links');
+menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+let category='all';
+const filters=[...document.querySelectorAll('.filter')],products=[...document.querySelectorAll('.product')],search=document.querySelector('#search');
+const normalize=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function filterProducts(){let count=0;products.forEach(p=>{const match=(category==='all'||p.dataset.cat===category)&&normalize(p.dataset.name).includes(normalize(search.value.trim()));p.hidden=!match;if(match)count++});document.querySelector('#empty').hidden=count!==0}
+filters.forEach(b=>b.addEventListener('click',()=>{category=b.dataset.cat;filters.forEach(f=>{f.classList.toggle('active',f===b);f.setAttribute('aria-pressed',String(f===b))});filterProducts()}));search.addEventListener('input',filterProducts);
+const service=document.querySelector('#service'),description=document.querySelector('#description'),quote=document.querySelector('#quote'),result=document.querySelector('#result'),summary=document.querySelector('#summary'),status=document.querySelector('#action-status');
+document.querySelectorAll('[data-service]').forEach(b=>b.addEventListener('click',()=>{service.value=b.dataset.service; result.hidden=true;document.querySelector('#contacto').scrollIntoView({behavior:'smooth'});document.querySelector('#brand').focus({preventScroll:true})}));
+document.querySelectorAll('[data-part]').forEach(b=>b.addEventListener('click',()=>{service.value='Consulta de refacción';description.value='Me interesa consultar: '+b.dataset.part+'.';result.hidden=true;document.querySelector('#contacto').scrollIntoView({behavior:'smooth'});document.querySelector('#brand').focus({preventScroll:true})}));
+quote.addEventListener('submit',e=>{e.preventDefault();summary.textContent='Tipo de atención: '+service.value+'\nMarca: '+document.querySelector('#brand').value.trim()+'\nModelo: '+(document.querySelector('#model').value.trim()||'Por confirmar')+'\nDescripción: '+description.value.trim();result.hidden=false;status.textContent='';result.scrollIntoView({behavior:'smooth',block:'nearest'})});
+document.querySelector('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(summary.textContent);status.textContent='Solicitud copiada.'}catch{status.textContent='Selecciona y copia manualmente el texto anterior.'}});

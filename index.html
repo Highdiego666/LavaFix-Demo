@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#103653">
+<meta name="description" content="Concepto de página para servicios de reparación de lavadoras y venta de refacciones.">
+<meta name="robots" content="noindex,nofollow">
+<title>LavaFix | Reparación de lavadoras y refacciones</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="demobar"><span>Vista previa comercial · Datos e imágenes ilustrativos</span></div>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="#inicio" aria-label="LavaFix inicio"><span class="washer-logo"><i></i></span><span>Lava<span class="logo-fix">Fix</span><small>SERVICIO Y REFACCIONES</small></span></a>
+<button id="menu" class="menu" aria-expanded="false" aria-controls="links">Menú <span>☰</span></button>
+<nav id="links" aria-label="Navegación principal"><a href="#servicios">Servicios</a><a href="#refacciones">Refacciones</a><a href="#proceso">Cómo funciona</a><a href="#contacto" class="nav-btn">Solicitar atención</a></nav>
+</div></header>
+<main id="inicio">
+<section class="hero"><div class="wrap hero-layout">
+<div class="hero-copy"><div class="eyebrow"><span class="pulse"></span> ESPECIALISTAS EN LAVADORAS</div>
+<h1>Que tu lavadora vuelva a <span>funcionar.</span></h1>
+<p>Reparaciones, mantenimiento y refacciones para cuidar el equipo que hace más fácil tu día a día.</p>
+<div class="hero-btns"><a href="#contacto" class="btn primary">Solicitar diagnóstico</a><a href="#refacciones" class="btn outline">Ver refacciones</a></div>
+<div class="hero-notes"><span>✓ Atención personalizada</span><span>✓ Consulta por marca y modelo</span></div>
+</div>
+<div class="hero-visual"><img src="tecnico.webp" alt="Imagen ilustrativa de un técnico revisando una lavadora"><div class="visual-tag"><span class="tag-icon">✓</span><div><strong>Servicio técnico</strong><small>Diagnóstico y reparación</small></div></div></div>
+</div></section>
+<section class="section" id="servicios"><div class="wrap"><div class="section-heading"><div><p class="kicker">NUESTROS SERVICIOS</p><h2>¿Qué necesita tu lavadora?</h2></div><p>Identifica el problema y cuéntanos qué le sucede a tu equipo para iniciar la consulta.</p></div>
+<div class="service-grid">
+<article class="service"><span class="service-icon">🔧</span><h3>Diagnóstico y reparación</h3><p>Para equipos que no encienden, presentan fallas de funcionamiento o muestran códigos de error.</p><button class="text-btn" data-service="Diagnóstico y reparación">Consultar servicio <span>＋</span></button></article>
+<article class="service"><span class="service-icon">💧</span><h3>Fallas de lavado y drenado</h3><p>Revisión de problemas de llenado, desagüe, centrifugado, fugas o ruidos inusuales.</p><button class="text-btn" data-service="Fallas de lavado y drenado">Consultar servicio <span>＋</span></button></article>
+<article class="service"><span class="service-icon">⚙</span><h3>Mantenimiento</h3><p>Revisión preventiva y mantenimiento de componentes para conservar el funcionamiento del equipo.</p><button class="text-btn" data-service="Mantenimiento">Consultar servicio <span>＋</span></button></article>
+</div></div></section>
+<section class="section catalog" id="refacciones"><div class="wrap">
+<div class="section-heading"><div><p class="kicker">CATÁLOGO DE REFACCIONES</p><h2>La pieza que necesitas</h2></div><p>Explora ejemplos de refacciones y consulta compatibilidad con tu lavadora.</p></div>
+<div class="catalog-tools"><div class="filters" aria-label="Filtrar refacciones"><button class="filter active" data-cat="all" aria-pressed="true">Todas</button><button class="filter" data-cat="hidraulica" aria-pressed="false">Agua y drenado</button><button class="filter" data-cat="mecanica" aria-pressed="false">Mecánicas</button><button class="filter" data-cat="electronica" aria-pressed="false">Electrónicas</button></div><label class="search"><span aria-hidden="true">⌕</span><input type="search" id="search" placeholder="Buscar pieza..." aria-label="Buscar refacción"></label></div>
+<div class="product-grid" id="products">
+<article class="product" data-cat="hidraulica" data-name="Bomba de desagüe drenaje"><div class="part-photo part-1" role="img" aria-label="Bomba de desagüe"></div><div class="product-info"><p class="part-type">AGUA Y DRENADO</p><h3>Bomba de desagüe</h3><p>Para el sistema de drenado del equipo.</p><button class="product-btn" data-part="Bomba de desagüe">Consultar pieza</button></div></article>
+<article class="product" data-cat="mecanica" data-name="Banda de transmisión correa"><div class="part-photo part-2" role="img" aria-label="Banda de transmisión"></div><div class="product-info"><p class="part-type">MECÁNICAS</p><h3>Banda de transmisión</h3><p>Para sistemas de transmisión por banda.</p><button class="product-btn" data-part="Banda de transmisión">Consultar pieza</button></div></article>
+<article class="product" data-cat="hidraulica" data-name="Válvula de entrada solenoide agua"><div class="part-photo part-3" role="img" aria-label="Válvula de entrada"></div><div class="product-info"><p class="part-type">AGUA Y DRENADO</p><h3>Válvula de entrada</h3><p>Para el control del ingreso de agua.</p><button class="product-btn" data-part="Válvula de entrada">Consultar pieza</button></div></article>
+<article class="product" data-cat="electronica" data-name="Tarjeta electrónica placa control"><div class="part-photo part-4" role="img" aria-label="Tarjeta electrónica"></div><div class="product-info"><p class="part-type">ELECTRÓNICAS</p><h3>Tarjeta electrónica</h3><p>Módulos de control según marca y modelo.</p><button class="product-btn" data-part="Tarjeta electrónica">Consultar pieza</button></div></article>
+</div><p class="empty" id="empty" hidden>No encontramos piezas con esa búsqueda. Prueba otro término o consulta directamente.</p><p class="catalog-note">Catálogo ilustrativo. Existencias, marcas y precios por confirmar con el negocio.</p>
+</div></section>
+<section class="process section" id="proceso"><div class="wrap"><p class="kicker">ATENCIÓN SIN COMPLICACIONES</p><h2>Así podemos ayudarte</h2><div class="steps">
+<div class="step"><span>1</span><div><h3>Describe la falla</h3><p>Indica la marca, el modelo y lo que le ocurre a tu lavadora.</p></div></div><div class="step"><span>2</span><div><h3>Consulta las opciones</h3><p>El técnico revisará qué tipo de servicio o pieza necesitas.</p></div></div><div class="step"><span>3</span><div><h3>Confirma el servicio</h3><p>Acuerda con el negocio el costo, disponibilidad y atención.</p></div></div></div></div></section>
+<section id="contacto" class="contact"><div class="wrap contact-layout"><div class="contact-copy"><p class="kicker">SOLICITA INFORMACIÓN</p><h2>Cuéntanos qué necesitas.</h2><p>Completa los datos de tu equipo para preparar una solicitud de servicio o refacción.</p><div class="contact-detail"><span>ℹ</span><div><strong>Demostración del formulario</strong><p>El teléfono, WhatsApp, ubicación y horarios se incorporarán cuando el negocio confirme sus datos.</p></div></div></div>
+<form id="quote" class="quote"><h3>Solicitud de atención</h3><div class="form-row"><label>Tipo de atención<select id="service" required><option value="Diagnóstico y reparación">Diagnóstico y reparación</option><option>Fallas de lavado y drenado</option><option>Mantenimiento</option><option>Consulta de refacción</option></select></label><label>Marca de lavadora<input id="brand" placeholder="Ej. Whirlpool" required></label></div><label>Modelo (opcional)<input id="model" placeholder="Modelo o número de serie"></label><label>¿Qué problema tiene o qué pieza busca?<textarea id="description" rows="4" required placeholder="Ej. La lavadora no centrifuga..."></textarea></label><button type="submit" class="btn primary full">Preparar solicitud</button><p class="form-note">Modo demostración: no envía ni almacena tus datos.</p><div id="result" class="result" hidden><strong>Solicitud preparada</strong><pre id="summary"></pre><button type="button" class="product-btn" id="copy">Copiar solicitud</button><p id="action-status" role="status"></p></div></form>
+</div></section>
+</main>
+<footer><div class="wrap foot"><a class="brand foot-brand" href="#inicio"><span class="washer-logo"><i></i></span><span>Lava<span class="logo-fix">Fix</span><small>SERVICIO Y REFACCIONES</small></span></a><p>Concepto de sitio web · Marca provisional</p><a href="#inicio">Volver al inicio</a></div></footer>
+<script src="script.js"></script>
+</body></html>
